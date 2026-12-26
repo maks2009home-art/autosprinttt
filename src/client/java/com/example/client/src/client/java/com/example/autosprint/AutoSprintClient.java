@@ -14,7 +14,7 @@ public class AutoSprintClient implements ClientModInitializer {
 
     private void onTick(Minecraft client) {
         LocalPlayer player = client.player;
-        if (player == null || client.level == null || client.screen != null) {
+        if (player == null || client.level == null) {
             client.options.keySprint.setDown(false);
             return;
         }
